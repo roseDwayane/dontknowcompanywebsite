@@ -1,0 +1,122 @@
+/* 頁尾 */
+.footer {
+    background: #1a1a1a;
+    color: white;
+    padding: 4rem 2rem 2rem;
+}
+
+.footer-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.footer-slogan p {
+    font-size: 2rem;
+    font-weight: 300;
+    margin-bottom: 3rem;
+    color: #667eea;
+}
+
+.footer-message {
+    margin-bottom: 3rem;
+}
+
+.paper-plane {
+    display: inline-block;
+    color: #667eea;
+    text-decoration: none;
+    margin-bottom: 1rem;
+    padding: 1rem;
+    border: 1px solid #667eea;
+    border-radius: 50%;
+    transition: all 0.3s ease;
+}
+
+.paper-plane:hover {
+    background: #667eea;
+    color: white;
+    transform: translateY(-3px);
+}
+
+.footer-message p {
+    margin-bottom: 0.5rem;
+    line-height: 1.6;
+}
+
+.footer-company {
+    margin-bottom: 3rem;
+}
+
+.footer-company h1 {
+    font-size: 1.8rem;
+    margin-bottom: 1rem;
+}
+
+.footer-company address {
+    font-style: normal;
+    line-height: 1.6;
+}
+
+.footer-nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 2rem;
+    margin-bottom: 3rem;
+}
+
+.footer-nav a {
+    color: white;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+.footer-nav a::after {
+    content: '';
+    position: absolute;
+    bottom: -5px;
+    left: 0;
+    width: 0;
+    height: 1px;
+    background: #667eea;
+    transition: width 0.3s ease;
+}
+
+.footer-nav a:hover::after {
+    width: 100%;
+}
+
+.footer-nav a:hover {
+    color: #667eea;
+}
+
+.footer-bottom {
+    border-top: 1px solid #333;
+    padding-top: 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.company-loop {
+    overflow: hidden;
+    white-space: nowrap;
+    position: relative;
+}
+
+.company-loop span {
+    display: inline-block;
+    animation: scroll 25s linear infinite;
+    color: #666;
+    font-size: 0.9rem;
+    margin-right: 3rem;
+}
+
+@keyframes scroll {
+    0% { transform: translateX(100vw); }
+    100% { transform: translateX(-100%); }
+}

@@ -1,0 +1,1016 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>巧手科技有限公司 | CHAO-DESIGN.CO</title>
+    <link rel="icon" type="image/png" href="src/assets/favicon.png">
+    <link rel="shortcut icon" type="image/png" href="src/assets/favicon.png">
+    <!-- 基礎樣式 -->
+    <link rel="stylesheet" href="src/styles/base.css">
+    <!-- 導航樣式 -->
+    <link rel="stylesheet" href="src/styles/navigation.css">
+    <!-- 主頁樣式 -->
+    <link rel="stylesheet" href="src/styles/hero.css">
+    <!-- 關於我們頁面樣式 -->
+    <link rel="stylesheet" href="src/styles/about.css">
+    <!-- 服務頁面樣式 -->
+    <link rel="stylesheet" href="src/styles/service.css">
+    <!-- 維修頁面樣式 -->
+    <link rel="stylesheet" href="src/styles/repair.css">
+    <!-- 作品集頁面樣式 -->
+    <link rel="stylesheet" href="src/styles/portfolio.css">
+    <!-- 內容頁面樣式 -->
+    <link rel="stylesheet" href="src/styles/content.css">
+    <!-- 環繞文字特效樣式 -->
+    <link rel="stylesheet" href="src/styles/curved-loop.css">
+    <!-- 組件樣式 -->
+    <link rel="stylesheet" href="src/styles/components.css">
+    <!-- 頁尾樣式 -->
+    <link rel="stylesheet" href="src/styles/footer.css">
+    <!-- 響應式樣式 -->
+    <link rel="stylesheet" href="src/styles/responsive.css">
+    <!-- 其他樣式 -->
+</head>
+<body>
+    <!-- 跳至內容連結 -->
+    <a href="#main-content" class="skip-link">跳至主要內容</a>
+    
+    <!-- 全局動畫開關 -->
+    <div id="animation-toggle" class="animation-toggle disabled" title="點擊開啟動畫效果">
+        <div class="toggle-switch">
+            <div class="toggle-handle"></div>
+        </div>
+    </div>
+    
+    <!-- 導航列 -->
+    <header class="header">
+        <nav class="nav">
+            <a href="#" class="logo"></a>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="#about" class="nav-link">
+                        <span class="nav-jp">首頁</span>
+                        <span class="nav-en">HOME</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="#company" class="nav-link">
+                        <span class="nav-jp">公司簡介</span>
+                        <span class="nav-en">ABOUT</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="#service" class="nav-link">
+                        <span class="nav-jp">服務介紹</span>
+                        <span class="nav-en">SERVICE</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="#portfolio" class="nav-link">
+                        <span class="nav-jp">作品集</span>
+                        <span class="nav-en">PORTFOLIO</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="#repair" class="nav-link">
+                        <span class="nav-jp">維修服務</span>
+                        <span class="nav-en">REPAIR</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="#contact" class="nav-link">
+                        <span class="nav-jp">聯絡我們</span>
+                        <span class="nav-en">CONTACT</span>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- 左側導航快捷按鈕（保留 ABOUT，避免無效連結） -->
+    <nav class="side-navigation">
+        <ul class="side-nav-list">
+            <li class="side-nav-item">
+                <a href="#about" class="side-nav-link">
+                    <span class="side-nav-bullet"></span>
+                    <span class="side-nav-text">HOME</span>
+                </a>
+            </li>
+            <li class="side-nav-item">
+                <a href="#company" class="side-nav-link">
+                    <span class="side-nav-bullet"></span>
+                    <span class="side-nav-text">ABOUT</span>
+                </a>
+            </li>
+            <li class="side-nav-item">
+                <a href="#service" class="side-nav-link">
+                    <span class="side-nav-bullet"></span>
+                    <span class="side-nav-text">SERVICE</span>
+                </a>
+            </li>
+            <li class="side-nav-item">
+                <a href="#repair" class="side-nav-link">
+                    <span class="side-nav-bullet"></span>
+                    <span class="side-nav-text">REPAIR</span>
+                </a>
+            </li>
+            <li class="side-nav-item">
+                <a href="#portfolio" class="side-nav-link">
+                    <span class="side-nav-bullet"></span>
+                    <span class="side-nav-text">PORTFOLIO</span>
+                </a>
+            </li>
+            <li class="side-nav-item">
+                <a href="#contact" class="side-nav-link">
+                    <span class="side-nav-bullet"></span>
+                    <span class="side-nav-text">CONTACT</span>
+                </a>
+            </li>
+        </ul>
+    </nav>
+
+    <!-- 主要內容 -->
+    <main id="main-content">
+        <!-- 主視覺區域 -->
+        <section id="about" class="hero">
+            <div class="hero-background"></div>
+            <div class="hero-content">
+                <h1 class="hero-title scroll-reveal">想像力，環繞世界</h1>
+                <p class="hero-subtitle scroll-reveal">To a business that no one in the world has ever entered before.</p>
+                <div class="hero-description scroll-reveal">
+                    <p>我們以「＆」為主題</p>
+                    <p>『連結個體與個體，創造充滿生命力的世界』</p>
+                    <p>為了這個目標，進行事業與服務開發的公司。</p>
+                </div>
+            </div>
+            <canvas id="hero-smoke-fireworks" aria-hidden="true"></canvas>
+            <!-- 版權信息 -->
+            <div class="copyright">© 2025 CHAO Ltd.</div>
+        </section>
+
+        <!-- 水平滾動服務區域（預設隱藏，點擊服務介紹時顯示） -->
+        <section id="service" class="horizontal-scroll-section">
+            <div class="horizontal-scroll-container">
+                <div class="horizontal-scroll-content">
+                    <div class="service-intro">
+                        <h2 class="scroll-reveal">我們的服務</h2>
+                        <p class="service-subtitle scroll-reveal">What we do</p>
+                        <p class="service-description scroll-reveal">
+                            以數位行銷業務為主，<br>
+                            擅長跨越行業界線進行供需動向的元分析和優化。<br>
+                            此外，我們也經營自有產品和媒體，並與合作夥伴共同<br>
+                            企劃和開發軟體服務。
+                        </p>
+                    </div>
+                    
+                    <div class="service-cards">
+                        <div class="service-card scroll-reveal" data-service="01">
+                            <div class="service-number">01</div>
+                            <h3>網站設計開發</h3>
+                            <div class="service-label">Web Design</div>
+                            <p>支持年間300件以上專案的專業創意團隊，與客戶企業共同面對挑戰，從整體策劃到設計製作、實裝部署，提供全方位支援。</p>
+                        </div>
+                        
+                        <div class="service-card scroll-reveal" data-service="02">
+                            <div class="service-number">02</div>
+                            <h3>廣告運營</h3>
+                            <div class="service-label">Advertisement</div>
+                            <p>提供搜尋廣告、顯示廣告、影片廣告等全方位運營服務。不僅參數調整，更包含用戶動線設計到創意元素的綜合優化。</p>
+                        </div>
+                        
+                        <div class="service-card scroll-reveal" data-service="03">
+                            <div class="service-number">03</div>
+                            <h3>業務開發</h3>
+                            <div class="service-label">Business Development</div>
+                            <p>與客戶企業共同發揮雙方優勢與資源，開發合作事業及成立合資公司。跨越行業界線，持續創造全新價值。</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- 頁數指示器 -->
+            <div class="service-pagination">
+                <div class="pagination-dot active" data-page="1"></div>
+                <div class="pagination-dot" data-page="2"></div>
+            </div>
+        </section>
+
+        <!-- 公司簡介區域 -->
+        <section id="company" class="about-section">
+            <div class="about-container">
+                <div class="about-layout">
+                    <div class="about-left">
+                        <div class="about-header">
+                            <p class="about-subtitle scroll-reveal">About Us</p>
+                            <h2 class="about-title scroll-reveal">關於我們</h2>
+                        </div>
+                        
+                        <div class="about-content">
+                            <div class="about-text scroll-reveal">
+                                <p>巧手科技有限公司（CHAO-DESIGN.CO）致力於透過數位創新連結世界。</p>
+                                <p>我們相信「＆」的力量——連結個體與個體，創造充滿生命力的世界。</p>
+                                <p>在這個快速變化的數位時代，我們以專業的技術能力和創新的思維，為客戶提供最優質的服務。</p>
+                            </div>
+                            
+                            <div class="about-stats-container">
+                                <div class="about-stats">
+                                    <div class="stat-item scroll-reveal">
+                                        <div class="stat-number">300+</div>
+                                        <div class="stat-label">年度專案</div>
+                                    </div>
+                                    <div class="stat-item scroll-reveal">
+                                        <div class="stat-number">50+</div>
+                                        <div class="stat-label">合作夥伴</div>
+                                    </div>
+                                    <div class="stat-item scroll-reveal">
+                                        <div class="stat-number">5+</div>
+                                        <div class="stat-label">年經驗</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="about-right">
+                        <div class="about-image"></div>
+                    </div>
+                </div>
+                
+                <!-- 時間軸區域 - 新版本 -->
+                <div class="milestone-container">
+                    <div class="milestone-header">
+                        <h3 class="milestone-title">MILESTONE.</h3>
+                        <h4 class="milestone-brand">巧手科技</h4>
+                    </div>
+                    
+                    <div class="milestone-timeline">
+                        <div class="milestone-item" data-year="2014">
+                            <div class="milestone-header-row">
+                                <div class="milestone-image">
+                                    <img src="/src/assets/ph3.jpg" alt="2014年公司成立" class="milestone-photo">
+                                </div>
+                                <div class="milestone-year-info">
+                                    <div class="milestone-year">2014</div>
+                                    <div class="milestone-phase">FOUNDED</div>
+                                </div>
+                            </div>
+                            <div class="milestone-content">
+                                <p>座落於東海，手機維修部成立。</p>
+                                <p>從版塊形成的第一天起，持續不斷的聚合、張裂、錯動。</p>
+                                <p>擠壓成火山，埋入進海水，規律與不規律地版塊運動。</p>
+                            </div>
+                        </div>
+                        
+                        <div class="milestone-item" data-year="2016">
+                            <div class="milestone-header-row">
+                                <div class="milestone-image">
+                                    <img src="/src/assets/ph4.jpg" alt="2016年沙鹿分店成立" class="milestone-photo">
+                                </div>
+                                <div class="milestone-year-info">
+                                    <div class="milestone-year">2016</div>
+                                    <div class="milestone-phase">EXPANSION</div>
+                                </div>
+                            </div>
+                            <div class="milestone-content">
+                                <p>位於沙鹿，成立第二間分店。</p>
+                                <p>擴大服務範圍，為更多客戶提供專業維修服務。</p>
+                                <p>從單一據點擴展至雙店經營，展現公司成長的決心與實力。</p>
+                            </div>
+                        </div>
+                        
+                        <div class="milestone-item" data-year="2020">
+                            <div class="milestone-header-row">
+                                <div class="milestone-image">
+                                    <img src="/src/assets/ph5.jpg" alt="2020年電腦部門成立" class="milestone-photo">
+                                </div>
+                                <div class="milestone-year-info">
+                                    <div class="milestone-year">2020</div>
+                                    <div class="milestone-phase">COMPUTER</div>
+                                </div>
+                            </div>
+                            <div class="milestone-content">
+                                <p>成立電腦部門，並拓展中小企業、政府機關之業務。</p>
+                                <p>服務範圍從個人客戶擴展至企業級解決方案。</p>
+                                <p>專業技術團隊進駐，提供全方位的IT服務支援。</p>
+                            </div>
+                        </div>
+                        
+                        <div class="milestone-item" data-year="2022">
+                            <div class="milestone-header-row">
+                                <div class="milestone-image">
+                                    <img src="/src/assets/ph6.jpg" alt="2022年電商部門成立" class="milestone-photo">
+                                </div>
+                                <div class="milestone-year-info">
+                                    <div class="milestone-year">2022</div>
+                                    <div class="milestone-phase">E-COMMERCE</div>
+                                </div>
+                            </div>
+                            <div class="milestone-content">
+                                <p>成立電商部門，於西屯成立分布所。</p>
+                                <p>拓展線上服務平台，提供更便利的購物體驗。</p>
+                                <p>數位轉型的重要里程碑，開啟線上服務新紀元。</p>
+                            </div>
+                        </div>
+                        
+                        <div class="milestone-item" data-year="2023">
+                            <div class="milestone-header-row">
+                                <div class="milestone-image">
+                                    <img src="/src/assets/ph7.jpg" alt="2023年軟體部門成立" class="milestone-photo">
+                                </div>
+                                <div class="milestone-year-info">
+                                    <div class="milestone-year">2023</div>
+                                    <div class="milestone-phase">SOFTWARE</div>
+                                </div>
+                            </div>
+                            <div class="milestone-content">
+                                <p>成立軟體部門，致力開發網頁及ERP購物車系統。</p>
+                                <p>從硬體維修服務延伸至數位化解決方案，為客戶提供更全面的服務。</p>
+                                <p>技術創新驅動，打造智慧化服務生態系統。</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- 品牌牆區域 -->
+                <div class="brand-wall-container">
+                    <div class="brand-wall-header">
+                        <h3 class="brand-wall-title">PARTNERS.</h3>
+                        <h4 class="brand-wall-subtitle">合作夥伴</h4>
+                    </div>
+                    
+                    <div class="brand-wall-wrapper">
+                        <!-- 第一排：向左滾動 -->
+                        <div class="brand-wall-row brand-wall-row-left">
+                            <div class="brand-wall-grid">
+                                <div class="brand-item" data-brand="apple">
+                                    <div class="brand-logo">Apple</div>
+                                </div>
+                                <div class="brand-item" data-brand="samsung">
+                                    <div class="brand-logo">Samsung</div>
+                                </div>
+                                <div class="brand-item" data-brand="asus">
+                                    <img src="src/assets/logo/asus-logo.png" alt="ASUS" class="brand-logo-img">
+                                </div>
+                                <div class="brand-item" data-brand="dell">
+                                    <div class="brand-logo">Dell</div>
+                                </div>
+                                <div class="brand-item" data-brand="hp">
+                                    <div class="brand-logo">HP</div>
+                                </div>
+                                <div class="brand-item" data-brand="lenovo">
+                                    <div class="brand-logo">Lenovo</div>
+                                </div>
+                                <div class="brand-item" data-brand="acer">
+                                    <div class="brand-logo">Acer</div>
+                                </div>
+                                <div class="brand-item" data-brand="msi">
+                                    <div class="brand-logo">MSI</div>
+                                </div>
+                                <div class="brand-item" data-brand="xiaomi">
+                                    <div class="brand-logo">小米</div>
+                                </div>
+                                <div class="brand-item" data-brand="oppo">
+                                    <div class="brand-logo">OPPO</div>
+                                </div>
+                                <div class="brand-item" data-brand="vivo">
+                                    <div class="brand-logo">VIVO</div>
+                                </div>
+                                <div class="brand-item" data-brand="huawei">
+                                    <div class="brand-logo">華為</div>
+                                </div>
+                                <div class="brand-item" data-brand="sony">
+                                    <div class="brand-logo">Sony</div>
+                                </div>
+                                <div class="brand-item" data-brand="nokia">
+                                    <div class="brand-logo">Nokia</div>
+                                </div>
+                                <div class="brand-item" data-brand="surface">
+                                    <div class="brand-logo">Surface</div>
+                                </div>
+                                <div class="brand-item" data-brand="ipad">
+                                    <div class="brand-logo">iPad</div>
+                                </div>
+                                <div class="brand-item" data-brand="macbook">
+                                    <div class="brand-logo">MacBook</div>
+                                </div>
+                                <div class="brand-item" data-brand="gigabyte">
+                                    <div class="brand-logo">技嘉</div>
+                                </div>
+                                <!-- 重複品牌項目用於無限滾動 -->
+                                <div class="brand-item" data-brand="apple">
+                                    <div class="brand-logo">Apple</div>
+                                </div>
+                                <div class="brand-item" data-brand="samsung">
+                                    <div class="brand-logo">Samsung</div>
+                                </div>
+                                <div class="brand-item" data-brand="asus">
+                                    <img src="src/assets/logo/asus-logo.png" alt="ASUS" class="brand-logo-img">
+                                </div>
+                                <div class="brand-item" data-brand="dell">
+                                    <div class="brand-logo">Dell</div>
+                                </div>
+                                <div class="brand-item" data-brand="hp">
+                                    <div class="brand-logo">HP</div>
+                                </div>
+                                <div class="brand-item" data-brand="lenovo">
+                                    <div class="brand-logo">Lenovo</div>
+                                </div>
+                                <div class="brand-item" data-brand="acer">
+                                    <div class="brand-logo">Acer</div>
+                                </div>
+                                <div class="brand-item" data-brand="msi">
+                                    <div class="brand-logo">MSI</div>
+                                </div>
+                                <div class="brand-item" data-brand="xiaomi">
+                                    <div class="brand-logo">小米</div>
+                                </div>
+                                <div class="brand-item" data-brand="oppo">
+                                    <div class="brand-logo">OPPO</div>
+                                </div>
+                                <div class="brand-item" data-brand="vivo">
+                                    <div class="brand-logo">VIVO</div>
+                                </div>
+                                <div class="brand-item" data-brand="huawei">
+                                    <div class="brand-logo">華為</div>
+                                </div>
+                                <div class="brand-item" data-brand="sony">
+                                    <div class="brand-logo">Sony</div>
+                                </div>
+                                <div class="brand-item" data-brand="nokia">
+                                    <div class="brand-logo">Nokia</div>
+                                </div>
+                                <div class="brand-item" data-brand="surface">
+                                    <div class="brand-logo">Surface</div>
+                                </div>
+                                <div class="brand-item" data-brand="ipad">
+                                    <div class="brand-logo">iPad</div>
+                                </div>
+                                <div class="brand-item" data-brand="macbook">
+                                    <div class="brand-logo">MacBook</div>
+                                </div>
+                                <div class="brand-item" data-brand="gigabyte">
+                                    <div class="brand-logo">技嘉</div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- 第二排：向右滾動 -->
+                        <div class="brand-wall-row brand-wall-row-right">
+                            <div class="brand-wall-grid">
+                                <div class="brand-item" data-brand="lg">
+                                    <div class="brand-logo">LG</div>
+                                </div>
+                                <div class="brand-item" data-brand="motorola">
+                                    <div class="brand-logo">Motorola</div>
+                                </div>
+                                <div class="brand-item" data-brand="htc">
+                                    <div class="brand-logo">HTC</div>
+                                </div>
+                                <div class="brand-item" data-brand="oneplus">
+                                    <div class="brand-logo">OnePlus</div>
+                                </div>
+                                <div class="brand-item" data-brand="realme">
+                                    <div class="brand-logo">Realme</div>
+                                </div>
+                                <div class="brand-item" data-brand="pixel">
+                                    <div class="brand-logo">Pixel</div>
+                                </div>
+                                <div class="brand-item" data-brand="intel">
+                                    <div class="brand-logo">Intel</div>
+                                </div>
+                                <div class="brand-item" data-brand="amd">
+                                    <div class="brand-logo">AMD</div>
+                                </div>
+                                <div class="brand-item" data-brand="nvidia">
+                                    <div class="brand-logo">NVIDIA</div>
+                                </div>
+                                <div class="brand-item" data-brand="corsair">
+                                    <div class="brand-logo">Corsair</div>
+                                </div>
+                                <div class="brand-item" data-brand="razer">
+                                    <div class="brand-logo">Razer</div>
+                                </div>
+                                <div class="brand-item" data-brand="logitech">
+                                    <div class="brand-logo">Logitech</div>
+                                </div>
+                                <div class="brand-item" data-brand="steelseries">
+                                    <div class="brand-logo">SteelSeries</div>
+                                </div>
+                                <div class="brand-item" data-brand="hyperx">
+                                    <div class="brand-logo">HyperX</div>
+                                </div>
+                                <div class="brand-item" data-brand="coolermaster">
+                                    <div class="brand-logo">CoolerMaster</div>
+                                </div>
+                                <div class="brand-item" data-brand="thermaltake">
+                                    <div class="brand-logo">Thermaltake</div>
+                                </div>
+                                <div class="brand-item" data-brand="asus-rog">
+                                    <div class="brand-logo">ROG</div>
+                                </div>
+                                <!-- 重複品牌項目用於無限滾動 -->
+                                <div class="brand-item" data-brand="lg">
+                                    <div class="brand-logo">LG</div>
+                                </div>
+                                <div class="brand-item" data-brand="motorola">
+                                    <div class="brand-logo">Motorola</div>
+                                </div>
+                                <div class="brand-item" data-brand="htc">
+                                    <div class="brand-logo">HTC</div>
+                                </div>
+                                <div class="brand-item" data-brand="oneplus">
+                                    <div class="brand-logo">OnePlus</div>
+                                </div>
+                                <div class="brand-item" data-brand="realme">
+                                    <div class="brand-logo">Realme</div>
+                                </div>
+                                <div class="brand-item" data-brand="pixel">
+                                    <div class="brand-logo">Pixel</div>
+                                </div>
+                                <div class="brand-item" data-brand="intel">
+                                    <div class="brand-logo">Intel</div>
+                                </div>
+                                <div class="brand-item" data-brand="amd">
+                                    <div class="brand-logo">AMD</div>
+                                </div>
+                                <div class="brand-item" data-brand="nvidia">
+                                    <div class="brand-logo">NVIDIA</div>
+                                </div>
+                                <div class="brand-item" data-brand="corsair">
+                                    <div class="brand-logo">Corsair</div>
+                                </div>
+                                <div class="brand-item" data-brand="razer">
+                                    <div class="brand-logo">Razer</div>
+                                </div>
+                                <div class="brand-item" data-brand="logitech">
+                                    <div class="brand-logo">Logitech</div>
+                                </div>
+                                <div class="brand-item" data-brand="steelseries">
+                                    <div class="brand-logo">SteelSeries</div>
+                                </div>
+                                <div class="brand-item" data-brand="hyperx">
+                                    <div class="brand-logo">HyperX</div>
+                                </div>
+                                <div class="brand-item" data-brand="coolermaster">
+                                    <div class="brand-logo">CoolerMaster</div>
+                                </div>
+                                <div class="brand-item" data-brand="thermaltake">
+                                    <div class="brand-logo">Thermaltake</div>
+                                </div>
+                                <div class="brand-item" data-brand="asus-rog">
+                                    <div class="brand-logo">ROG</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 聯絡我們區域 -->
+        <section id="contact" class="content-section">
+            <div class="content-container">
+                <div class="content-layout">
+                    <div class="content-left">
+                        <div class="content-header">
+                            <p class="content-subtitle scroll-reveal">Contact</p>
+                            <h2 class="content-title scroll-reveal">聯絡我們</h2>
+                        </div>
+                        
+                        <div class="content-content">
+                            <!-- 空白內容區域，可在這裡添加任何需要的內容 -->
+                        </div>
+                    </div>
+                    
+                    <div class="content-right">
+                        <div class="company-info">
+                            <div class="company-block">
+                                <dl class="company-list">
+                                    <div class="company-row">
+                                        <dt>公司名稱</dt>
+                                        <dd>巧手科技有限公司</dd>
+                                    </div>
+                                    <div class="company-row">
+                                        <dt>地址</dt>
+                                        <dd>台中市龍井區藝術街15巷1號</dd>
+                                    </div>
+                                    <div class="company-row">
+                                        <dt>統一編號</dt>
+                                        <dd>83417067</dd>
+                                    </div>
+                                    <div class="company-row">
+                                        <dt>業務內容</dt>
+                                        <dd>網站設計開發／手機維修／電腦維修</dd>
+                                    </div>
+                                    <div class="company-row">
+                                        <dt>代表人</dt>
+                                        <dd>林彥銘</dd>
+                                    </div>
+                                    <div class="company-row">
+                                        <dt>電話</dt>
+                                        <dd>0918155131</dd>
+                                    </div>
+                                </dl>
+                            </div>
+
+                            <div class="company-block">
+                                <dl class="company-list">
+                                    <div class="company-row">
+                                        <dt>Company name</dt>
+                                        <dd>Chao-design Technology Co., Ltd.</dd>
+                                    </div>
+                                    <div class="company-row">
+                                        <dt>Address</dt>
+                                        <dd>No.1, Ln. 15, Yishu St., Longjing Dist., Taichung City</dd>
+                                    </div>
+                                    <div class="company-row">
+                                        <dt>Tax ID</dt>
+                                        <dd>83417067</dd>
+                                    </div>
+                                    <div class="company-row">
+                                        <dt>Business</dt>
+                                        <dd>Web design & development / Mobile repair / Computer repair</dd>
+                                    </div>
+                                    <div class="company-row">
+                                        <dt>Representative</dt>
+                                        <dd>Eric Lin</dd>
+                                    </div>
+                                    <div class="company-row">
+                                        <dt>Tel.</dt>
+                                        <dd>0918155131</dd>
+                                    </div>
+                                </dl>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 作品集區域 -->
+        <section id="portfolio" class="portfolio-section">
+            <div class="portfolio-container">
+                <div class="portfolio-header">
+                    <p class="portfolio-subtitle scroll-reveal">PORTFOLIO</p>
+                    <h2 class="portfolio-title scroll-reveal">作品集</h2>
+                    <p class="portfolio-description scroll-reveal">展示近期專案與開發成果，涵蓋網站開發、系統整合、數據分析等多元領域</p>
+                </div>
+
+                <div class="portfolio-gallery">
+                    <!-- 作品卡 1：戰力系統 -->
+                    <div class="portfolio-card scroll-reveal">
+                        <div class="card-image">
+                            <img src="src/assets/logo.png" alt="戰力系統">
+                        </div>
+                        <div class="card-content">
+                            <h3>味全龍戰力系統</h3>
+                            <p>藉由完整的資料庫設計，將棒球比賽中的一切資訊進行呈現，並透過完整的數據分析演算法，讓比賽紀錄、球員管理以及影片分析、數據呈現通通一站式展現。</p>
+                            <div class="card-tags">
+                                <span class="tag">#數據視覺化</span>
+                                <span class="tag">#客製化網站</span>
+                                <span class="tag">#影像處理</span>
+                            </div>
+                            <div class="card-footer">
+                                <span class="card-client">共享棒球</span>
+                                <a href="http://114.32.1.126/RecordingSystem/" target="_blank" class="card-link">查看作品 ➜</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 作品卡 2：TASA FLUTE Software -->
+                    <div class="portfolio-card scroll-reveal">
+                        <div class="card-image">
+                            <img src="src/assets/logo.png" alt="TASA FLUTE 月球探測軟體">
+                        </div>
+                        <div class="card-content">
+                            <h3>TASA FLUTE 月球探測相機系統</h3>
+                            <p>為國家太空中心開發的月球登陸器 #2 (OSE-LL2) 相機控制系統，整合 UV/VIS 雙鏡頭模組、濾光片輪控制、影像感測器管理、GUI 控制介面及 FLUTE 資料庫，支援天文觀測與地形成像雙模式，實現月球表面科學探測任務。</p>
+                            <div class="card-tags">
+                                <span class="tag">#飛向宇宙</span>
+                                <span class="tag">#浩瀚無垠</span>
+                                <span class="tag">#太空探測</span>
+                                <span class="tag">#月球任務</span>
+                                <span class="tag">#影像系統</span>
+                            </div>
+                            <div class="card-footer">
+                                <span class="card-client">TASA 國家太空中心</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 作品卡 3：修蘋果形象網站 -->
+                    <div class="portfolio-card scroll-reveal">
+                        <div class="card-image">
+                            <img src="src/assets/logo.png" alt="修蘋果形象網站">
+                        </div>
+                        <div class="card-content">
+                            <h3>修蘋果形象網站</h3>
+                            <p>專業Apple產品維修服務形象網站，採用現代化設計語言，提供清晰的服務資訊展示、線上預約系統，提升品牌形象與客戶體驗。</p>
+                            <div class="card-tags">
+                                <span class="tag">#形象網站</span>
+                                <span class="tag">#RWD響應式</span>
+                                <span class="tag">#品牌設計</span>
+                            </div>
+                            <div class="card-footer">
+                                <span class="card-client">修蘋果</span>
+                                <a href="https://fixcollege.com.tw/" target="_blank" class="card-link">查看作品 ➜</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 作品卡 4：捌貨生鮮購物車系統 -->
+                    <div class="portfolio-card scroll-reveal">
+                        <div class="card-image">
+                            <img src="src/assets/logo.png" alt="捌貨生鮮購物車">
+                        </div>
+                        <div class="card-content">
+                            <h3>捌貨生鮮購物車系統</h3>
+                            <p>專為生鮮電商打造的完整購物車系統，整合庫存管理、訂單處理、物流追蹤，支援多種付款方式，提供流暢的線上購物體驗。</p>
+                            <div class="card-tags">
+                                <span class="tag">#電商系統</span>
+                                <span class="tag">#購物車</span>
+                                <span class="tag">#庫存管理</span>
+                            </div>
+                            <div class="card-footer">
+                                <span class="card-client">捌貨生鮮有限公司</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 作品卡 5：智能學習輔助系統 -->
+                    <div class="portfolio-card scroll-reveal">
+                        <div class="card-image">
+                            <img src="src/assets/logo.png" alt="智能學習輔助系統">
+                        </div>
+                        <div class="card-content">
+                            <h3>智能學習輔助系統</h3>
+                            <p>與國立清華大學合作開發的AI驅動學習平台，運用機器學習演算法分析學習行為，提供個人化學習路徑建議，有效提升學習成效。</p>
+                            <div class="card-tags">
+                                <span class="tag">#教育科技</span>
+                                <span class="tag">#AI應用</span>
+                                <span class="tag">#個人化學習</span>
+                            </div>
+                            <div class="card-footer">
+                                <span class="card-client">國立清華大學</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 作品卡 6：數據整合平台 -->
+                    <div class="portfolio-card scroll-reveal">
+                        <div class="card-image">
+                            <img src="src/assets/logo.png" alt="數據整合平台">
+                        </div>
+                        <div class="card-content">
+                            <h3>運動科學數據整合平台</h3>
+                            <p>為國家運動科學中心打造的專業數據整合系統，整合多源運動數據、生理監測資訊，提供深度分析與視覺化報表，協助運動員科學化訓練。</p>
+                            <div class="card-tags">
+                                <span class="tag">#數據整合</span>
+                                <span class="tag">#運動科學</span>
+                                <span class="tag">#大數據分析</span>
+                            </div>
+                            <div class="card-footer">
+                                <span class="card-client">國家運動科學中心</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 作品卡 7：會計智能辨識系統 -->
+                    <div class="portfolio-card scroll-reveal">
+                        <div class="card-image">
+                            <img src="src/assets/logo.png" alt="會計智能辨識系統">
+                        </div>
+                        <div class="card-content">
+                            <h3>會計智能辨識系統</h3>
+                            <p>結合OCR光學辨識與AI技術的智能會計系統，自動辨識發票、單據資訊，快速建立帳務記錄，大幅提升會計作業效率，降低人為錯誤。</p>
+                            <div class="card-tags">
+                                <span class="tag">#AI辨識</span>
+                                <span class="tag">#OCR技術</span>
+                                <span class="tag">#財務系統</span>
+                            </div>
+                            <div class="card-footer">
+                                <span class="card-client">科索智幻</span>
+                                <a href="https://enterprise.fixcollege.com.tw/login/?next=/" target="_blank" class="card-link">查看作品 ➜</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 作品卡 8：排班App -->
+                    <div class="portfolio-card scroll-reveal">
+                        <div class="card-image">
+                            <img src="src/assets/logo.png" alt="排班管理系統">
+                        </div>
+                        <div class="card-content">
+                            <h3>智能排班管理系統</h3>
+                            <p>專為企業打造的雲端排班管理應用，支援多班次設定、人力調度、請假申請、出勤記錄，提供直覺化介面與即時通知功能，簡化人力管理流程。</p>
+                            <div class="card-tags">
+                                <span class="tag">#人力管理</span>
+                                <span class="tag">#雲端應用</span>
+                                <span class="tag">#行動裝置</span>
+                            </div>
+                            <div class="card-footer">
+                                <a href="http://125.229.100.163:88/calendar/" target="_blank" class="card-link">查看作品 ➜</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 作品卡 9：aeball運動器材共享 -->
+                    <div class="portfolio-card scroll-reveal">
+                        <div class="card-image">
+                            <img src="src/assets/logo.png" alt="aeball運動器材共享">
+                        </div>
+                        <div class="card-content">
+                            <h3>aeball 運動器材共享平台</h3>
+                            <p>創新的運動器材共享服務平台，整合預約系統、定位服務、支付功能，讓使用者輕鬆租借運動器材，推廣運動風氣，實現資源共享理念。</p>
+                            <div class="card-tags">
+                                <span class="tag">#共享經濟</span>
+                                <span class="tag">#運動平台</span>
+                                <span class="tag">#系統整合</span>
+                            </div>
+                            <div class="card-footer">
+                                <span class="card-client">aeball</span>
+                                <a href="https://aeball.com.tw/" target="_blank" class="card-link">查看作品 ➜</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 作品卡 10：行先下單系統 -->
+                    <div class="portfolio-card scroll-reveal">
+                        <div class="card-image">
+                            <img src="src/assets/logo.png" alt="行先下單系統">
+                        </div>
+                        <div class="card-content">
+                            <h3>行先訂單管理系統</h3>
+                            <p>企業級訂單管理解決方案，提供完整的訂單處理流程、客戶管理、報表分析功能，支援多通路整合，幫助企業提升營運效率。</p>
+                            <div class="card-tags">
+                                <span class="tag">#訂單系統</span>
+                                <span class="tag">#企業應用</span>
+                                <span class="tag">#流程管理</span>
+                            </div>
+                            <div class="card-footer">
+                                <a href="https://hangsian.tw/login" target="_blank" class="card-link">查看作品 ➜</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 作品卡 11：玩家電腦電商平台 -->
+                    <div class="portfolio-card scroll-reveal">
+                        <div class="card-image">
+                            <img src="src/assets/logo.png" alt="玩家電腦電商平台">
+                        </div>
+                        <div class="card-content">
+                            <h3>玩家電腦電商平台</h3>
+                            <p>專業電腦周邊設備電商平台，整合產品展示、購物車、會員系統、後台管理，提供完整的B2C電商解決方案，優化使用者購物體驗。</p>
+                            <div class="card-tags">
+                                <span class="tag">#電商平台</span>
+                                <span class="tag">#B2C系統</span>
+                                <span class="tag">#會員管理</span>
+                            </div>
+                            <div class="card-footer">
+                                <a href="http://60.198.79.27:3882/services" target="_blank" class="card-link">查看作品 ➜</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 作品卡 12：iSmart ERP -->
+                    <div class="portfolio-card scroll-reveal">
+                        <div class="card-image">
+                            <img src="src/assets/logo.png" alt="iSmart ERP">
+                        </div>
+                        <div class="card-content">
+                            <h3>iSmart 企業資源規劃系統</h3>
+                            <p>全方位企業資源規劃(ERP)系統，涵蓋財務、庫存、採購、銷售等核心模組，支援多租戶架構，協助企業數位轉型，提升營運效能。</p>
+                            <div class="card-tags">
+                                <span class="tag">#ERP系統</span>
+                                <span class="tag">#企業管理</span>
+                                <span class="tag">#多租戶</span>
+                            </div>
+                            <div class="card-footer">
+                                <a href="http://60.198.79.27:3333/" target="_blank" class="card-link">查看作品 ➜</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 作品卡 13：浩哥ERP -->
+                    <div class="portfolio-card scroll-reveal">
+                        <div class="card-image">
+                            <img src="src/assets/logo.png" alt="浩哥ERP">
+                        </div>
+                        <div class="card-content">
+                            <h3>浩哥企業管理系統</h3>
+                            <p>針對中小企業需求客製化的ERP系統，簡化複雜的企業流程管理，提供直覺操作介面，整合進銷存、財務、人事等功能模組。</p>
+                            <div class="card-tags">
+                                <span class="tag">#客製化ERP</span>
+                                <span class="tag">#中小企業</span>
+                                <span class="tag">#進銷存</span>
+                            </div>
+                            <div class="card-footer">
+                                <a href="http://60.198.79.27:666/" target="_blank" class="card-link">查看作品 ➜</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 作品卡 14：華辰MES -->
+                    <div class="portfolio-card scroll-reveal">
+                        <div class="card-image">
+                            <img src="src/assets/logo.png" alt="華辰MES">
+                        </div>
+                        <div class="card-content">
+                            <h3>華辰製造執行系統</h3>
+                            <p>專為製造業設計的MES系統，即時監控生產流程、品質管理、設備狀態，整合IoT技術實現智慧製造，提升生產效率與產品品質。</p>
+                            <div class="card-tags">
+                                <span class="tag">#MES系統</span>
+                                <span class="tag">#智慧製造</span>
+                                <span class="tag">#IoT整合</span>
+                            </div>
+                            <div class="card-footer">
+                                <a href="http://60.198.79.27:99/" target="_blank" class="card-link">查看作品 ➜</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 作品卡 15：成舍電商平台 -->
+                    <div class="portfolio-card scroll-reveal">
+                        <div class="card-image">
+                            <img src="src/assets/logo.png" alt="成舍電商平台">
+                        </div>
+                        <div class="card-content">
+                            <h3>成舍精品電商平台</h3>
+                            <p>高質感精品電商網站，結合前台購物體驗與後台管理系統，採用現代化設計風格，提供完整的產品展示、購物流程與訂單管理功能。</p>
+                            <div class="card-tags">
+                                <span class="tag">#精品電商</span>
+                                <span class="tag">#全端開發</span>
+                                <span class="tag">#UX設計</span>
+                            </div>
+                            <div class="card-footer">
+                                <span class="card-client">成舍</span>
+                                <a href="https://www.chengshe.tw/products" target="_blank" class="card-link">查看作品 ➜</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 維修服務區域 -->
+        <section id="repair" class="repair-section">
+            <!-- CurvedLoop 特效容器 -->
+            <div id="repair-curved-loop"></div>
+
+            <div class="repair-container">
+                <div class="repair-layout">
+                    <div class="repair-left">
+                        <div class="repair-header">
+                            <p class="repair-subtitle scroll-reveal">Repair Service</p>
+                            <h2 class="repair-title scroll-reveal">維修服務</h2>
+                        </div>
+
+                        <div class="repair-content">
+                            <div class="repair-text scroll-reveal">
+                                <p>我們提供專業的維修服務，確保您的設備和系統能夠持續穩定運行。</p>
+                                <p>從硬體維修到軟體故障排除，我們擁有豐富的經驗和專業的技術團隊。</p>
+                                <p>快速響應、專業診斷、優質服務，是我們對每一位客戶的承諾。</p>
+                            </div>
+
+                            <div class="repair-stats-container">
+                                <div class="repair-stats">
+                                    <div class="stat-item scroll-reveal">
+                                        <div class="stat-number">24h</div>
+                                        <div class="stat-label">快速響應</div>
+                                    </div>
+                                    <div class="stat-item scroll-reveal">
+                                        <div class="stat-number">99%</div>
+                                        <div class="stat-label">修復成功率</div>
+                                    </div>
+                                    <div class="stat-item scroll-reveal">
+                                        <div class="stat-number">1000+</div>
+                                        <div class="stat-label">維修案例</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="repair-right">
+                        <div class="repair-image"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    
+
+    <!-- 全局動畫控制器 - 必須最先載入 -->
+    <script src="src/scripts/animation-controller.js"></script>
+    <script src="src/scripts/advanced.js"></script>
+    <!-- CurvedLoop 組件 -->
+    <script src="src/components/CurvedLoop.js"></script>
+    <!-- 暫停載入煙火效果腳本 -->
+    <!-- <script src="src/scripts/fireworks.js"></script> -->
+    <script src="src/scripts/silver-fluid.js"></script>
+    <script src="src/scripts/global-mouse-glow.js"></script>
+    <script src="src/scripts/main.js"></script>
+</body>
+</html>

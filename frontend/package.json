@@ -1,0 +1,21 @@
+{
+  "name": "ampersand-frontend",
+  "version": "1.0.0",
+  "description": "Frontend for Ampersand website clone",
+  "main": "index.html",
+  "scripts": {
+    "dev": "npx vite",
+    "build": "npx vite build",
+    "preview": "npx vite preview"
+  },
+  "keywords": [
+    "vite",
+    "frontend",
+    "ampersand"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "vite": "^4.5.14"
+  }
+}

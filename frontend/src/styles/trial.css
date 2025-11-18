@@ -1,0 +1,209 @@
+/* 產品試用頁面樣式 */
+.trial-section {
+    display: none; /* 預設隱藏 */
+    min-height: 100vh;
+    padding: 8rem 8rem 4rem;
+    position: relative;
+    z-index: 5;
+}
+
+/* 當點擊導航連結時顯示產品試用區域 */
+body.view-trial .trial-section {
+    display: flex;
+    position: relative;
+    z-index: 10;
+    align-items: flex-start;
+    justify-content: flex-start;
+}
+
+body.view-trial .hero {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 0;
+}
+
+body.view-trial .hero-background {
+    z-index: -1;
+}
+
+body.view-trial #hero-fluid-bg {
+    z-index: -1;
+}
+
+body.view-trial .hero .hero-content { 
+    display: none; 
+}
+
+body.view-trial #service { 
+    display: none; 
+}
+
+body.view-trial .about-section { 
+    display: none; 
+}
+
+body.view-trial .content-section { 
+    display: none; 
+}
+
+body.view-trial .repair-section { 
+    display: none; 
+}
+
+.trial-container {
+    width: 100%;
+    max-width: none;
+    text-align: left;
+    position: relative;
+    z-index: 15;
+    background: transparent;
+}
+
+.trial-layout {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: start;
+    gap: 1rem;
+}
+
+.trial-left {
+    flex: 1;
+    text-align: left;
+}
+
+.trial-right {
+    display: flex;
+    justify-content: flex-end;
+}
+
+.trial-header {
+    margin-bottom: 4rem;
+    text-align: left;
+}
+
+.trial-title {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: #000000;
+    margin-bottom: 1rem;
+    letter-spacing: 0.05em;
+    line-height: 1.2;
+    text-align: left;
+}
+
+.trial-subtitle {
+    font-family: "Archivo", sans-serif;
+    font-size: 4rem;
+    color: #000000;
+    font-weight: 900;
+    letter-spacing: 0.05em;
+    -webkit-text-stroke: 2px #000000;
+    margin-bottom: 1.5rem;
+    line-height: 1;
+    text-align: left;
+}
+
+.trial-content {
+    min-height: 200px;
+}
+
+/* 產品試用內容樣式 */
+.trial-intro {
+    margin-bottom: 3rem;
+}
+
+.trial-intro p {
+    font-size: 1rem;
+    line-height: 1.6;
+    color: #333333;
+    margin-bottom: 1rem;
+}
+
+.trial-options {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.trial-option {
+    background: rgba(255, 255, 255, 0.9);
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.trial-option:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.15);
+}
+
+.trial-option h3 {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: #000000;
+    margin-bottom: 1rem;
+}
+
+.trial-option p {
+    font-size: 0.95rem;
+    color: #666666;
+    line-height: 1.5;
+    margin-bottom: 1.5rem;
+}
+
+.trial-btn {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: white;
+    border: none;
+    padding: 0.75rem 1.5rem;
+    border-radius: 6px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.trial-btn:hover {
+    background: linear-gradient(135deg, #5a6fd8, #6a4190);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(102, 126, 234, 0.3);
+}
+
+.trial-image {
+    width: 400px;
+    height: 300px;
+    background: linear-gradient(135deg, #f5f7fa, #c3cfe2);
+    border-radius: 12px;
+    position: relative;
+    overflow: hidden;
+}
+
+.trial-image::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 80px;
+    height: 80px;
+    background: rgba(102, 126, 234, 0.1);
+    border-radius: 50%;
+}
+
+.trial-image::after {
+    content: '試用體驗';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: #667eea;
+    text-align: center;
+    margin-top: 60px;
+}

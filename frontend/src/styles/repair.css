@@ -1,0 +1,170 @@
+/* Repair 頁面樣式 */
+.repair-section {
+    display: none; /* 預設隱藏repair區域 */
+    min-height: 100vh;
+    padding: 8rem 2rem 4rem;
+    position: relative;
+    z-index: 5;
+}
+
+/* 當點擊導航連結時顯示repair區域 */
+body.view-repair .repair-section {
+    display: flex;
+    position: relative;
+    z-index: 10; /* 確保repair內容在hero背景之上 */
+    align-items: center;
+    justify-content: center;
+}
+
+body.view-repair .hero {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 0; /* 作為背景 */
+}
+
+body.view-repair .hero-background {
+    z-index: -1; /* 確保背景在repair內容之下但在hero之上 */
+}
+
+body.view-repair #hero-fluid-bg {
+    z-index: -1; /* 確保銀色流體背景在repair內容之下但在hero之上 */
+}
+
+body.view-repair .hero .hero-content { 
+    display: none; 
+}
+
+body.view-service .repair-section { 
+    display: none; 
+}
+
+body.view-repair #service { 
+    display: none; 
+}
+
+body.view-repair .about-section { 
+    display: none; 
+}
+
+.repair-container {
+    max-width: 1200px;
+    width: 100%;
+    text-align: center;
+    position: relative;
+    z-index: 15;
+    background: transparent;
+    padding: 3rem 0 3rem 3rem;
+    border-radius: 20px;
+}
+
+.repair-header {
+    margin-bottom: 4rem;
+    text-align: left;
+    display: block;
+}
+
+.repair-title {
+    font-size: 1.1rem;
+    font-weight: 400;
+    color: #000000;
+    margin-bottom: 1rem;
+    letter-spacing: 0.05em;
+    line-height: 1.2;
+    text-align: left;
+    display: block;
+}
+
+.repair-subtitle {
+    font-family: "Archivo", sans-serif;
+    font-size: 4rem;
+    color: #000000;
+    font-weight: 900;
+    letter-spacing: 0.05em;
+    -webkit-text-stroke: 2px #000000;
+    text-stroke: 2px #000000;
+    margin-bottom: 1.5rem;
+    line-height: 1;
+    text-align: left;
+    display: block;
+}
+
+.repair-layout {
+    display: flex;
+    align-items: flex-start;
+    gap: 4rem;
+}
+
+.repair-left {
+    flex: 1;
+    text-align: left;
+}
+
+.repair-right {
+    flex: 1;
+    position: relative;
+    min-height: 600px;
+}
+
+.repair-image {
+    width: 400px;
+    height: 600px;
+    position: absolute;
+    top: -100px;
+    right: -50px;
+    overflow: hidden;
+    border-radius: 20px;
+    background-image: url('../assets/ph12.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+    transform: rotate(90deg);
+}
+
+.repair-image:hover {
+    transform: rotate(90deg) scale(1.02);
+}
+
+.repair-content {
+    display: flex;
+    flex-direction: column;
+    gap: 3rem;
+    align-items: flex-start;
+}
+
+.repair-text {
+    text-align: left;
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: #495057;
+    max-width: 100%;
+    margin: 0;
+}
+
+.repair-stats-container {
+    display: flex;
+    justify-content: flex-start;
+    width: 100%;
+    max-width: 100%;
+    margin: 0;
+}
+
+.repair-text p {
+    margin-bottom: 1.5rem;
+}
+
+.repair-text p:last-child {
+    margin-bottom: 0;
+}
+
+.repair-stats {
+    display: flex;
+    flex-direction: row;
+    gap: 2rem;
+    justify-content: space-between;
+    align-items: center;
+}

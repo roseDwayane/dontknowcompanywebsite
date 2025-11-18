@@ -1,0 +1,100 @@
+/* 環繞文字效果樣式 */
+.curved-loop-container {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+    pointer-events: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* CurvedLoop 組件樣式 */
+.curved-loop-jacket {
+    min-height: 200px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    position: relative;
+    z-index: 2;
+}
+
+.curved-loop-svg {
+    user-select: none;
+    width: 100%;
+    aspect-ratio: 100 / 12;
+    overflow: visible;
+    display: block;
+    font-size: 3rem;
+    fill: rgba(0, 0, 0, 0.5);
+    user-select: none;
+    -moz-user-select: none;
+    -webkit-user-select: none;
+    font-weight: 900;
+    text-transform: uppercase;
+    line-height: 1;
+    opacity: 1;
+    transition: opacity 0.3s ease;
+}
+
+.curved-loop-svg text {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+}
+
+/* Repair 頁面專用的 CurvedLoop 樣式 */
+.repair-section .curved-loop-jacket {
+    position: fixed;
+    bottom: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 80%;
+    max-width: 1000px;
+    z-index: 20;
+    pointer-events: auto;
+}
+
+.repair-section .curved-loop-svg {
+    font-size: clamp(2rem, 4vw, 3.5rem);
+    fill: rgba(0, 0, 0, 0.5);
+    cursor: grab;
+    stroke: none;
+}
+
+.repair-section .curved-loop-svg:active {
+    cursor: grabbing;
+}
+
+/* 互動模式 */
+.curved-loop-container.interactive {
+    pointer-events: auto;
+    cursor: grab;
+}
+
+.curved-loop-container.interactive.dragging {
+    cursor: grabbing;
+}
+
+/* 響應式設計 */
+@media (max-width: 768px) {
+    .curved-loop-svg {
+        font-size: clamp(1.5rem, 3vw, 2.5rem);
+    }
+
+    .repair-section .curved-loop-jacket {
+        width: 90%;
+    }
+}
+
+@media (max-width: 480px) {
+    .curved-loop-svg {
+        font-size: clamp(1rem, 2.5vw, 2rem);
+    }
+
+    .repair-section .curved-loop-jacket {
+        width: 95%;
+    }
+}

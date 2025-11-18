@@ -1,0 +1,758 @@
+/* About 頁面樣式 */
+.about-section {
+    display: none; /* 預設隱藏about區域 */
+    min-height: 100vh;
+    padding: 8rem 2rem 4rem;
+    position: relative;
+    z-index: 5;
+}
+
+/* 當點擊導航連結時顯示about區域 */
+body.view-about .about-section {
+    display: flex;
+    position: relative;
+    z-index: 10; /* 確保about內容在hero背景之上 */
+    align-items: center;
+    justify-content: center;
+}
+
+body.view-about .hero {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 0; /* 作為背景 */
+}
+
+body.view-about .hero-background {
+    z-index: -1; /* 確保背景在about內容之下但在hero之上 */
+}
+
+body.view-about #hero-fluid-bg {
+    z-index: -1; /* 確保銀色流體背景在about內容之下但在hero之上 */
+}
+
+body.view-about .hero .hero-content { 
+    display: none; 
+}
+
+body.view-about #service { 
+    display: none; 
+}
+
+body.view-about .repair-section { 
+    display: none; 
+}
+
+.about-container {
+    max-width: 1200px;
+    text-align: center;
+    position: relative;
+    z-index: 15;
+    background: transparent;
+    border-radius: 20px;
+}
+
+.about-header {
+    margin-bottom: 4rem;
+    text-align: left;
+    display: block;
+}
+
+.about-title {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: #000000;
+    margin-bottom: 1rem;
+    letter-spacing: 0.05em;
+    line-height: 1.2;
+    text-align: left;
+    display: block;
+}
+
+.about-subtitle {
+    font-family: "Archivo", sans-serif;
+    font-size: 4rem;
+    color: #000000;
+    font-weight: 900;
+    letter-spacing: 0.05em;
+    -webkit-text-stroke: 2px #000000;
+    text-stroke: 2px #000000;
+    margin-bottom: 1.5rem;
+    line-height: 1;
+    text-align: left;
+    display: block;
+}
+
+.about-layout {
+    display: flex;
+    align-items: flex-start;
+    gap: 4rem;
+}
+
+.about-left {
+    flex: 1;
+    text-align: left;
+}
+
+.about-right {
+    flex: 1;
+    position: relative;
+    min-height: 600px;
+}
+
+.about-image {
+    width: 400px;
+    height: 600px;
+    position: absolute;
+    top: -100px;
+    right: -50px;
+    overflow: hidden;
+    border-radius: 20px;
+    background-image: url('../assets/ph1.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+    transform: rotate(90deg);
+}
+
+
+.about-content {
+    display: flex;
+    flex-direction: column;
+    gap: 3rem;
+    align-items: flex-start;
+}
+
+.about-text {
+    text-align: left;
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: #495057;
+    max-width: 100%;
+    margin: 0;
+}
+
+.about-stats-container {
+    display: flex;
+    justify-content: flex-start;
+    width: 100%;
+    max-width: 100%;
+    margin: 0;
+}
+
+.about-text p {
+    margin-bottom: 1.5rem;
+}
+
+.about-text p:last-child {
+    margin-bottom: 0;
+}
+
+.about-stats {
+    display: flex;
+    flex-direction: row;
+    gap: 2rem;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.stat-item {
+    text-align: center;
+    padding: 2rem;
+    background: url('../assets/bg1.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+    flex: 1;
+    min-width: 0;
+}
+
+.stat-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.15);
+}
+
+.stat-number {
+    font-size: 3rem;
+    font-weight: 700;
+    color: #2c3e50;
+    margin-bottom: 0.5rem;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.stat-label {
+    font-size: 1rem;
+    color: #6c757d;
+    font-weight: 500;
+    letter-spacing: 0.05em;
+}
+
+/* 新版時間軸樣式 - Block Studio 風格 */
+.milestone-container {
+    width: 100%;
+    margin: 4rem 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 300vh;
+    padding: 2rem 0;
+}
+
+.milestone-header {
+    text-align: center;
+    margin-bottom: 10rem;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.milestone-title {
+    font-size: 1.2rem;
+    font-weight: 400;
+    color: #333;
+    letter-spacing: 0.1em;
+    margin-bottom: 0.5rem;
+    text-align: center;
+    width: 100%;
+}
+
+.milestone-brand {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #333;
+    letter-spacing: 0.05em;
+    text-align: center;
+    width: 100%;
+}
+
+.milestone-timeline {
+    max-width: 900px;
+    width: 100%;
+    position: relative;
+    margin: 0 auto;
+}
+
+.milestone-item {
+    position: relative;
+    margin-bottom: 16rem;
+    opacity: 0;
+    visibility: visible;
+    transform: translateY(20px);
+    transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+.milestone-year {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #333;
+    margin-bottom: 1rem;
+    letter-spacing: 0.05em;
+}
+
+.milestone-phase {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #666;
+    letter-spacing: 0.1em;
+    margin-bottom: 4rem;
+    text-transform: uppercase;
+}
+
+.milestone-content {
+    font-size: 1rem;
+    line-height: 1.8;
+    color: #555;
+    text-align: justify;
+    overflow: hidden;
+}
+
+.milestone-content p {
+    margin-bottom: 1rem;
+}
+
+.milestone-content p:last-child {
+    margin-bottom: 0;
+}
+
+/* 時間軸標題行樣式 */
+.milestone-header-row {
+    position: relative;
+    margin-bottom: 2rem;
+    text-align: left;
+}
+
+/* 時間軸圖片樣式 - 文繞圖 */
+.milestone-image {
+    float: right;
+    margin: 0 0 1rem 2rem;
+    width: 400px;
+    height: 267px;
+    border-radius: 0;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    z-index: 10;
+}
+
+
+.milestone-photo {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 10s linear;
+    transform: scale(1);
+}
+
+.milestone-image.in-view .milestone-photo {
+    transform: scale(1.15);
+}
+
+/* 年份資訊樣式 */
+.milestone-year-info {
+    position: relative;
+    z-index: 5;
+}
+
+.milestone-year {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #333;
+    margin-bottom: 0.5rem;
+    letter-spacing: 0.05em;
+}
+
+.milestone-phase {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #666;
+    letter-spacing: 0.1em;
+}
+
+/* 2016年特殊樣式 - 參考2014年設計 */
+.milestone-item[data-year="2016"] .milestone-image {
+    float: left;
+    margin: 0 2rem 1rem 0;
+    width: 400px;
+    height: 267px;
+    border-radius: 0;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    z-index: 10;
+}
+
+.milestone-item[data-year="2016"] .milestone-photo {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 10s linear;
+    transform: scale(1);
+}
+
+.milestone-item[data-year="2016"] .milestone-image.in-view .milestone-photo {
+    transform: scale(1.15);
+}
+
+.milestone-item[data-year="2016"] .milestone-year-info {
+    position: relative;
+    z-index: 5;
+    text-align: right;
+}
+
+.milestone-item[data-year="2016"] .milestone-year {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #333;
+    margin-bottom: 0.5rem;
+    letter-spacing: 0.05em;
+}
+
+.milestone-item[data-year="2016"] .milestone-phase {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #666;
+    letter-spacing: 0.1em;
+}
+
+.milestone-item[data-year="2016"] .milestone-content {
+    text-align: right;
+}
+
+/* 2020年特殊樣式 - 右側圖片，左側文字 */
+.milestone-item[data-year="2020"] .milestone-image {
+    float: right;
+    margin: 0 0 1rem 2rem;
+    width: 400px;
+    height: 267px;
+    border-radius: 0;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    z-index: 10;
+}
+
+.milestone-item[data-year="2020"] .milestone-photo {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 10s linear;
+    transform: scale(1);
+}
+
+.milestone-item[data-year="2020"] .milestone-image.in-view .milestone-photo {
+    transform: scale(1.15);
+}
+
+.milestone-item[data-year="2020"] .milestone-year-info {
+    position: relative;
+    z-index: 5;
+    text-align: left;
+}
+
+.milestone-item[data-year="2020"] .milestone-year {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #333;
+    margin-bottom: 0.5rem;
+    letter-spacing: 0.05em;
+}
+
+.milestone-item[data-year="2020"] .milestone-phase {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #666;
+    letter-spacing: 0.1em;
+}
+
+.milestone-item[data-year="2020"] .milestone-content {
+    text-align: left;
+}
+
+/* 2022年特殊樣式 - 左側圖片，右側文字 */
+.milestone-item[data-year="2022"] .milestone-image {
+    float: left;
+    margin: 0 2rem 1rem 0;
+    width: 400px;
+    height: 267px;
+    border-radius: 0;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    z-index: 10;
+}
+
+.milestone-item[data-year="2022"] .milestone-photo {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 10s linear;
+    transform: scale(1);
+}
+
+.milestone-item[data-year="2022"] .milestone-image.in-view .milestone-photo {
+    transform: scale(1.15);
+}
+
+.milestone-item[data-year="2022"] .milestone-year-info {
+    position: relative;
+    z-index: 5;
+    text-align: right;
+}
+
+.milestone-item[data-year="2022"] .milestone-year {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #333;
+    margin-bottom: 0.5rem;
+    letter-spacing: 0.05em;
+}
+
+.milestone-item[data-year="2022"] .milestone-phase {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #666;
+    letter-spacing: 0.1em;
+}
+
+.milestone-item[data-year="2022"] .milestone-content {
+    text-align: right;
+}
+
+/* 2023年特殊樣式 - 右側圖片，左側文字 */
+.milestone-item[data-year="2023"] .milestone-image {
+    float: right;
+    margin: 0 0 1rem 2rem;
+    width: 400px;
+    height: 267px;
+    border-radius: 0;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    z-index: 10;
+}
+
+.milestone-item[data-year="2023"] .milestone-photo {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 10s linear;
+    transform: scale(1);
+}
+
+.milestone-item[data-year="2023"] .milestone-image.in-view .milestone-photo {
+    transform: scale(1.15);
+}
+
+.milestone-item[data-year="2023"] .milestone-year-info {
+    position: relative;
+    z-index: 5;
+    text-align: left;
+}
+
+.milestone-item[data-year="2023"] .milestone-year {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #333;
+    margin-bottom: 0.5rem;
+    letter-spacing: 0.05em;
+}
+
+.milestone-item[data-year="2023"] .milestone-phase {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #666;
+    letter-spacing: 0.1em;
+}
+
+.milestone-item[data-year="2023"] .milestone-content {
+    text-align: left;
+}
+
+/* 響應式設計 - 手機版圖片調整 */
+@media (max-width: 768px) {
+    .milestone-timeline {
+        padding: 0 20px;
+    }
+    
+    .milestone-header-row {
+        text-align: center;
+    }
+    
+    .milestone-image {
+        float: none;
+        width: 350px;
+        height: 233px;
+        margin: 0 auto 1rem auto;
+        display: block;
+    }
+    
+    
+    .milestone-year {
+        font-size: 2rem;
+    }
+    
+    .milestone-content {
+        text-align: left;
+    }
+    
+    /* 各年份手機版特殊調整 */
+    .milestone-item[data-year="2016"] .milestone-image,
+    .milestone-item[data-year="2020"] .milestone-image,
+    .milestone-item[data-year="2022"] .milestone-image,
+    .milestone-item[data-year="2023"] .milestone-image {
+        float: none;
+        width: 350px;
+        height: 233px;
+        margin: 0 auto 1rem auto;
+        display: block;
+    }
+}
+
+/* 品牌牆樣式 - 參考 Habito Studio 設計 */
+.brand-wall-container {
+    width: 100%;
+    margin: 8rem 0 0;
+}
+
+.brand-wall-header {
+    text-align: center;
+    margin-bottom: 4rem;
+}
+
+.brand-wall-title {
+    font-size: 1.2rem;
+    font-weight: 400;
+    color: #333;
+    letter-spacing: 0.1em;
+    margin-bottom: 0.5rem;
+}
+
+.brand-wall-subtitle {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #333;
+    letter-spacing: 0.05em;
+}
+
+.brand-wall-wrapper {
+    width: 100%;
+    overflow: hidden;
+    position: relative;
+    min-height: auto;
+}
+
+.brand-wall-row {
+    width: 100%;
+    overflow: hidden;
+    position: relative;
+    margin-bottom: 1rem;
+}
+
+.brand-wall-row:last-child {
+    margin-bottom: 0;
+}
+
+.brand-wall-grid {
+    display: flex;
+    gap: 1rem;
+    max-width: none;
+    width: max-content;
+    margin: 0 auto;
+    padding: 0 2rem;
+    overflow: visible;
+    position: relative;
+    will-change: transform;
+}
+
+.brand-item {
+    aspect-ratio: 1;
+    width: 200px;
+    height: 200px;
+    background: #ffffff;
+    border-radius: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+    position: relative;
+    overflow: hidden;
+    flex-shrink: 0;
+}
+
+.brand-logo {
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: #2c3e50;
+    text-align: center;
+    z-index: 2;
+    position: relative;
+}
+
+.brand-logo-img {
+    max-width: 80%;
+    max-height: 80%;
+    object-fit: contain;
+    z-index: 2;
+    position: relative;
+}
+
+/* 品牌牆響應式設計 */
+@media (max-width: 1200px) {
+    .brand-item {
+        width: 180px;
+        height: 180px;
+    }
+    
+    .brand-wall-grid {
+        gap: 0.8rem;
+    }
+    
+    .brand-wall-wrapper {
+        min-height: auto;
+    }
+}
+
+@media (max-width: 992px) {
+    .brand-item {
+        width: 160px;
+        height: 160px;
+    }
+    
+    .brand-wall-grid {
+        gap: 0.8rem;
+    }
+    
+    .brand-wall-wrapper {
+        min-height: auto;
+    }
+}
+
+@media (max-width: 768px) {
+    .brand-wall-container {
+        margin: 6rem 0 0;
+    }
+    
+    .brand-item {
+        width: 140px;
+        height: 140px;
+    }
+    
+    .brand-wall-grid {
+        gap: 0.6rem;
+        padding: 0 1rem;
+    }
+    
+    .brand-wall-wrapper {
+        min-height: auto;
+    }
+    
+    .brand-wall-row {
+        margin-bottom: 0.6rem;
+    }
+    
+    .brand-logo {
+        font-size: 1rem;
+    }
+    
+    .brand-wall-title {
+        font-size: 1.1rem;
+    }
+    
+    .brand-wall-subtitle {
+        font-size: 1.3rem;
+    }
+}
+
+@media (max-width: 576px) {
+    .brand-item {
+        width: 120px;
+        height: 120px;
+    }
+    
+    .brand-wall-grid {
+        gap: 0.5rem;
+    }
+    
+    .brand-wall-wrapper {
+        min-height: auto;
+    }
+    
+    .brand-wall-row {
+        margin-bottom: 0.5rem;
+    }
+    
+    .brand-logo {
+        font-size: 0.9rem;
+    }
+}

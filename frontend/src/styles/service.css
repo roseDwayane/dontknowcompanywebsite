@@ -1,0 +1,220 @@
+/* 視圖切換：預設隱藏服務區塊；切到服務時以 Hero 作為固定背景顯示銀色背景 */
+#service { display: none; }
+
+body.view-service .hero {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 0; /* 作為背景 */
+}
+
+body.view-service .hero .hero-content { display: none; }
+body.view-service #service { display: block; min-height: 100vh; position: relative; z-index: 1; background: transparent; }
+
+/* 水平滾動區域 */
+.horizontal-scroll-section {
+    position: relative;
+    height: 100vh;
+    overflow: hidden;
+}
+
+.horizontal-scroll-container {
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    overflow-x: auto;
+    overflow-y: hidden;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+    scroll-behavior: smooth;
+}
+
+/* 左右箭頭（桌面版） */
+.hs-arrow {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    border: 1px solid rgba(255,255,255,0.5);
+    background: rgba(255,255,255,0.35);
+    backdrop-filter: saturate(180%) blur(2px);
+    -webkit-backdrop-filter: saturate(180%) blur(2px);
+    color: #333;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    z-index: 5;
+    transition: all 0.2s ease;
+}
+
+.hs-arrow:hover {
+    background: rgba(255,255,255,0.5);
+    transform: translateY(-50%) scale(1.05);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+.hs-prev { left: 40px; }
+.hs-next { right: 40px; }
+
+@media (max-width: 1024px) {
+    .hs-arrow { display: none; }
+}
+
+.horizontal-scroll-container::-webkit-scrollbar {
+    display: none;
+}
+
+.horizontal-scroll-content {
+    display: flex;
+    height: 100%;
+    width: 200vw;
+    align-items: center;
+    transition: transform 0.6s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+.service-intro {
+    width: 100vw;
+    padding: 4rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background: transparent; /* 保持銀色背景可見 */
+    position: relative;
+}
+
+.service-intro h2 {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+    color: #333;
+}
+
+.service-subtitle {
+    font-size: 1.2rem;
+    color: #667eea;
+    margin-bottom: 2rem;
+    letter-spacing: 2px;
+}
+
+.service-description {
+    font-size: 1rem;
+    line-height: 1.8;
+    max-width: 600px;
+    color: #666;
+}
+
+.service-cards {
+    width: 100vw;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6rem;
+    padding: 2rem;
+    flex-wrap: nowrap;
+}
+
+.service-card {
+    width: 300px;
+    background: url('../assets/bg1.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 2.5rem 2rem;
+    border-radius: 20px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.1);
+    transition: all 0.1s ease-out;
+    position: relative;
+    overflow: hidden;
+    transform-style: preserve-3d;
+    backface-visibility: hidden;
+    will-change: transform;
+    flex-shrink: 0;
+}
+
+.service-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 3px;
+    background: linear-gradient(90deg, #667eea, #764ba2);
+    transition: left 0.5s ease;
+}
+
+.service-card:hover::before {
+    left: 0;
+}
+
+.service-card:hover {
+    box-shadow: 0 30px 80px rgba(0, 0, 0, 0.15);
+}
+
+.service-number {
+    font-size: 2rem;
+    font-weight: 700;
+    color: #667eea;
+    margin-bottom: 1rem;
+}
+
+.service-card h3 {
+    font-size: 1.4rem;
+    margin-bottom: 0.8rem;
+    color: #333;
+}
+
+.service-label {
+    font-size: 0.9rem;
+    color: #999;
+    margin-bottom: 1.5rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.service-card p {
+    font-size: 0.85rem;
+    line-height: 1.6;
+    color: #666;
+}
+
+/* Service區域頁數指示器 */
+.service-pagination {
+    position: absolute;
+    bottom: 30px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 12px;
+    z-index: 10;
+}
+
+.pagination-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.4);
+    border: 2px solid rgba(255, 255, 255, 0.6);
+    cursor: pointer;
+    transition: all 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    backdrop-filter: saturate(180%) blur(2px);
+    -webkit-backdrop-filter: saturate(180%) blur(2px);
+}
+
+.pagination-dot:hover {
+    background: rgba(255, 255, 255, 0.6);
+    border-color: rgba(255, 255, 255, 0.8);
+    transform: scale(1.1);
+}
+
+.pagination-dot.active {
+    background: rgba(255, 255, 255, 0.9);
+    border-color: rgba(255, 255, 255, 1);
+    transform: scale(1.2);
+    box-shadow: 0 0 15px rgba(255, 255, 255, 0.3);
+}

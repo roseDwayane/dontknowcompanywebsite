@@ -1,0 +1,285 @@
+/* 作品集頁面樣式 */
+.portfolio-section {
+    display: none; /* 預設隱藏 */
+    min-height: 100vh;
+    padding: 8rem 8rem 4rem;
+    position: relative;
+    z-index: 5;
+}
+
+/* 當點擊導航連結時顯示作品集區域 */
+body.view-portfolio .portfolio-section {
+    display: block;
+    position: relative;
+    z-index: 10;
+}
+
+body.view-portfolio .hero {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 0;
+}
+
+body.view-portfolio .hero-background {
+    z-index: -1;
+}
+
+body.view-portfolio #hero-fluid-bg {
+    z-index: -1;
+}
+
+body.view-portfolio .hero .hero-content {
+    display: none;
+}
+
+body.view-portfolio #service {
+    display: none;
+}
+
+body.view-portfolio .about-section {
+    display: none;
+}
+
+body.view-portfolio .content-section {
+    display: none;
+}
+
+body.view-portfolio .repair-section {
+    display: none;
+}
+
+.portfolio-container {
+    width: 100%;
+    max-width: 1400px;
+    margin: 0 auto;
+    text-align: left;
+    position: relative;
+    z-index: 15;
+    background: transparent;
+}
+
+.portfolio-header {
+    margin-bottom: 4rem;
+    text-align: left;
+}
+
+.portfolio-title {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: #000000;
+    margin-bottom: 1rem;
+    letter-spacing: 0.05em;
+    line-height: 1.2;
+    text-align: left;
+}
+
+.portfolio-subtitle {
+    font-family: "Archivo", sans-serif;
+    font-size: 4rem;
+    color: #000000;
+    font-weight: 900;
+    letter-spacing: 0.05em;
+    -webkit-text-stroke: 2px #000000;
+    margin-bottom: 1.5rem;
+    line-height: 1;
+    text-align: left;
+}
+
+.portfolio-description {
+    font-size: 1rem;
+    line-height: 1.6;
+    color: #333333;
+    margin-bottom: 1rem;
+    max-width: 800px;
+}
+
+/* 作品集網格布局 */
+.portfolio-gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+/* 作品卡片樣式 */
+.portfolio-card {
+    background-color: rgba(255, 255, 255, 0.95);
+    border-radius: 16px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    display: flex;
+    flex-direction: column;
+}
+
+.portfolio-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+}
+
+/* 卡片圖片區域 */
+.card-image {
+    width: 100%;
+    height: 200px;
+    background: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    overflow: hidden;
+}
+
+.card-image img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+}
+
+/* 卡片內容區域 */
+.card-content {
+    padding: 1.5rem;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.card-content h3 {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: #b22222;
+    margin: 0 0 1rem;
+    line-height: 1.3;
+}
+
+.card-content p {
+    font-size: 0.95rem;
+    line-height: 1.6;
+    color: #555555;
+    margin-bottom: 1rem;
+    flex: 1;
+}
+
+/* 標籤樣式 */
+.card-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-bottom: 1rem;
+}
+
+.card-tags .tag {
+    background-color: #e9ecef;
+    border-radius: 20px;
+    padding: 0.4rem 0.9rem;
+    font-size: 0.85rem;
+    color: #555555;
+    white-space: nowrap;
+    transition: background-color 0.2s ease;
+}
+
+.card-tags .tag:hover {
+    background-color: #dee2e6;
+}
+
+/* 卡片底部區域 */
+.card-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 1rem;
+    border-top: 1px solid #e9ecef;
+}
+
+.card-client {
+    font-size: 0.9rem;
+    color: #666666;
+    font-weight: 500;
+}
+
+.card-link {
+    text-decoration: none;
+    color: #007bff;
+    font-weight: 600;
+    font-size: 0.9rem;
+    transition: color 0.2s ease;
+}
+
+.card-link:hover {
+    color: #0056b3;
+    text-decoration: underline;
+}
+
+/* 響應式設計 */
+@media (max-width: 1200px) {
+    .portfolio-section {
+        padding: 6rem 4rem 3rem;
+    }
+
+    .portfolio-gallery {
+        grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+        gap: 1.5rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .portfolio-section {
+        padding: 5rem 2rem 2rem;
+    }
+
+    .portfolio-subtitle {
+        font-size: 2.5rem;
+        -webkit-text-stroke: 1.5px #000000;
+    }
+
+    .portfolio-title {
+        font-size: 1rem;
+    }
+
+    .portfolio-description {
+        font-size: 0.9rem;
+    }
+
+    .portfolio-gallery {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+
+    .card-image {
+        height: 180px;
+    }
+
+    .card-content h3 {
+        font-size: 1.1rem;
+    }
+
+    .card-content p {
+        font-size: 0.9rem;
+    }
+
+    .card-footer {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.5rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .portfolio-section {
+        padding: 4rem 1rem 2rem;
+    }
+
+    .portfolio-subtitle {
+        font-size: 2rem;
+    }
+
+    .portfolio-header {
+        margin-bottom: 2rem;
+    }
+
+    .card-content {
+        padding: 1.25rem;
+    }
+}

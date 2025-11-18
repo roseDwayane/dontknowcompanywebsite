@@ -1,0 +1,233 @@
+/* 導航列 */
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    background: transparent;
+    border-bottom: none;
+    box-shadow: none;
+    z-index: 1000;
+    padding: 1rem 2rem;
+    transition: all 0.3s ease;
+}
+
+.header.scrolled {
+    background: transparent;
+    box-shadow: none;
+}
+
+.nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.logo {
+    width: 120px;
+    height: 80px;
+    background-image: url('../assets/logo.png');
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    display: block;
+    border-radius: 4px;
+    transition: all 0.3s ease;
+    transform-origin: center center;
+    animation: logo-heartbeat 2.8s ease-in-out infinite;
+}
+
+.logo.hidden {
+    transform: translateY(-100px);
+    opacity: 0;
+}
+
+.logo:hover {
+    transform: scale(1.05);
+}
+
+@keyframes logo-heartbeat {
+    0%   { transform: scale(1); }
+    10%  { transform: scale(1.01); }   /* 第一次小幅脈動 */
+    14%  { transform: scale(1); }
+    20%  { transform: scale(1.035); }  /* 第二次稍大脈動 */
+    26%  { transform: scale(1); }
+    100% { transform: scale(1); }      /* 休止至循環結束 */
+}
+
+.nav-menu {
+    display: flex;
+    list-style: none;
+    gap: 2rem;
+    background: rgba(255, 255, 255, 0.18);
+    backdrop-filter: saturate(180%) blur(2px);
+    -webkit-backdrop-filter: saturate(180%) blur(2px);
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    border-radius: 12px;
+    padding: 0.5rem 1rem;
+}
+
+.nav-link {
+    text-decoration: none;
+    color: #333;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+.nav-link::after {
+    content: '';
+    position: absolute;
+    bottom: -5px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 0;
+    height: 2px;
+    background: linear-gradient(90deg, #667eea, #764ba2);
+    transition: width 0.3s ease;
+}
+
+.nav-link:hover::after {
+    width: 100%;
+}
+
+.nav-link:hover {
+    transform: translateY(-2px);
+}
+
+.nav-jp {
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+.nav-en {
+    font-size: 0.7rem;
+    color: #666;
+    margin-top: 2px;
+}
+
+/* 左側導航快捷按鈕 */
+.side-navigation {
+    position: fixed;
+    top: 50%;
+    left: 2rem;
+    transform: translateY(-50%);
+    z-index: 1000;
+    opacity: 0;
+    transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+/* 左側導航顯示狀態 */
+.side-navigation.ready {
+    opacity: 1;
+    transform: translateY(-50%);
+    transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+/* 左側導航隱藏效果 */
+.side-navigation.hidden {
+    opacity: 0;
+    transform: translateY(-50%) translateX(-100px);
+    pointer-events: none;
+}
+
+.side-nav-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+}
+
+.side-nav-item {
+    position: relative;
+}
+
+.side-nav-link {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    color: #333;
+    font-size: 0.8rem;
+    font-weight: 500;
+    letter-spacing: 0.8px;
+    transition: all 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    position: relative;
+    padding: 0.3rem 0;
+}
+
+.side-nav-bullet {
+    width: 6px;
+    height: 6px;
+    background-color: #333;
+    border-radius: 50%;
+    margin-right: 0.8rem;
+    transition: all 0.3s ease;
+    flex-shrink: 0;
+}
+
+.side-nav-text {
+    position: relative;
+    transition: all 0.3s ease;
+}
+
+.side-nav-link::before {
+    content: '';
+    position: absolute;
+    left: -1.5rem;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 0;
+    height: 1px;
+    background-color: #333;
+    transition: width 0.3s ease;
+}
+
+.side-nav-link:hover::before {
+    width: 1.2rem;
+}
+
+.side-nav-link:hover .side-nav-bullet {
+    background-color: #667eea;
+    transform: scale(1.2);
+    box-shadow: 0 0 8px rgba(102, 126, 234, 0.4);
+}
+
+.side-nav-link:hover .side-nav-text {
+    color: #667eea;
+    transform: translateX(5px);
+}
+
+.side-nav-link.active .side-nav-bullet {
+    background-color: #667eea;
+    transform: scale(1.1);
+    box-shadow: 0 0 6px rgba(102, 126, 234, 0.3);
+}
+
+.side-nav-link.active .side-nav-text {
+    color: #667eea;
+}
+
+.side-nav-link.active::before {
+    width: 1.2rem;
+}
+
+
+/* 左側選單紫色統一（提高優先度避免被覆蓋） */
+.side-navigation .side-nav-link:hover .side-nav-bullet { background-color: #667eea !important; }
+.side-navigation .side-nav-link:hover .side-nav-text { color: #667eea !important; }
+.side-navigation .side-nav-link.active .side-nav-bullet { background-color: #667eea !important; }
+.side-navigation .side-nav-link.active .side-nav-text { color: #667eea !important; }
+
+/* 導航列右側毛玻璃（提高優先度，避免被早期規則覆蓋） */
+.header .nav-menu {
+    background: rgba(255, 255, 255, 0.26) !important;
+    backdrop-filter: saturate(180%) blur(2px) !important;
+    -webkit-backdrop-filter: saturate(180%) blur(2px) !important;
+    border: 1px solid rgba(255, 255, 255, 0.2) !important;
+}
