@@ -1,0 +1,135 @@
+< !DOCTYPE html >
+  <html lang="zh-Hant">
+    <head>
+      <meta charset="UTF-8" />
+      <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <title>作品展示｜Portfolio</title>
+      <style>
+        body {
+          font - family: "Noto Sans TC", sans-serif;
+      background-color: #f8f9fa;
+      margin: 0;
+      padding: 40px 0;
+      color: #333;
+    }
+    header {
+          text - align: center;
+      margin-bottom: 40px;
+    }
+    header h1 {
+          font - size: 2em;
+      margin-bottom: 10px;
+    }
+    .gallery {
+          display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 20px;
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+    .card {
+          background - color: #fff;
+      border-radius: 16px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      overflow: hidden;
+      width: 320px;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    .card:hover {
+          transform: translateY(-5px);
+      box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    }
+    .card img {
+          width: 100%;
+      height: 180px;
+      object-fit: contain;
+      background: #fff;
+      padding: 10px;
+    }
+    .card-content {
+          padding: 20px;
+    }
+    .card-content h2 {
+          font - size: 1.25em;
+      margin: 0 0 10px;
+      color: #b22222;
+    }
+    .card-content p {
+          font - size: 0.95em;
+      line-height: 1.6;
+      margin-bottom: 15px;
+    }
+    .tags {
+          display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 10px;
+    }
+    .tag {
+          background - color: #e9ecef;
+      border-radius: 20px;
+      padding: 5px 12px;
+      font-size: 0.85em;
+      color: #555;
+    }
+    .link {
+          text - align: right;
+    }
+    .link a {
+          text - decoration: none;
+      color: #007bff;
+      font-weight: 500;
+    }
+    .link a:hover {
+          text - decoration: underline;
+    }
+  </style>
+    </head>
+    <body>
+      <header>
+        <h1>作品展示</h1>
+        <p>展示近期專案與開發成果</p>
+      </header>
+
+      <div class="gallery">
+        <!-- 作品卡 1：味全龍戰力系統 -->
+    <div class="card">
+         <img src="./logo.png" alt="味全龍 Logo">
+            <div class="card-content">
+              <h2>味全龍戰力系統</h2>
+              <p>
+                藉由完整的資料庫設計，將棒球比賽中的一切資訊進行呈現，並透過完整的數據分析演算法，讓比賽紀錄、球員管理以及影片分析、數據呈現通通一站式展現。
+        </p>
+              <div class="tags">
+                <span class="tag">#數據視覺化</span>
+                <span class="tag">#客製化網站</span>
+                <span class="tag">#影像處理</span>
+              </div>
+              <div class="link">
+                <a href="http://114.32.1.126/RecordingSystem/Home/Index" target="_blank">查看作品 ➜</a>
+              </div>
+            </div>
+    </div>
+
+          <!-- 範例卡 2：可自行複製修改 -->
+    <div class="card">
+            <img src="https://via.placeholder.com/300x180.png?text=Your+Project+Image" alt="Project Image">
+              <div class="card-content">
+                <h2>你的新作品名稱</h2>
+                <p>
+                  在這裡撰寫作品介紹，說明此專案的目的、使用技術與成果，簡潔清楚即可。
+        </p>
+                <div class="tags">
+                  <span class="tag">#範例標籤</span>
+                  <span class="tag">#網站設計</span>
+                  <span class="tag">#AI分析</span>
+                </div>
+                <div class="link">
+                  <a href="#" target="_blank">查看作品 ➜</a>
+                </div>
+              </div>
+    </div>
+          </div>
+</body>
+</html>
